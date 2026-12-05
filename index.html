@@ -17,8 +17,11 @@
       
       
       
+        
+      
+      
       <link rel="icon" href="img/satellite.png">
-      <meta name="generator" content="mkdocs-1.5.3, mkdocs-material-9.5.17">
+      <meta name="generator" content="mkdocs-1.6.0, mkdocs-material-9.7.7">
     
     
       
@@ -26,10 +29,10 @@
       
     
     
-      <link rel="stylesheet" href="assets/stylesheets/main.bcfcd587.min.css">
+      <link rel="stylesheet" href="assets/stylesheets/main.ec1eaa64.min.css">
       
         
-        <link rel="stylesheet" href="assets/stylesheets/palette.06af60db.min.css">
+        <link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
       
       
 
@@ -50,7 +53,7 @@
     
       <link rel="stylesheet" href="css/extra.css">
     
-    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
   
@@ -59,12 +62,11 @@
   
   
 
-<script id="__analytics">function __md_analytics(){function n(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],n("js",new Date),n("config","G-YPP6CHKDDE"),document.addEventListener("DOMContentLoaded",function(){document.forms.search&&document.forms.search.query.addEventListener("blur",function(){this.value&&n("event","search",{search_term:this.value})}),document$.subscribe(function(){var a=document.forms.feedback;if(void 0!==a)for(var e of a.querySelectorAll("[type=submit]"))e.addEventListener("click",function(e){e.preventDefault();var t=document.location.pathname,e=this.getAttribute("data-md-value");n("event","feedback",{page:t,data:e}),a.firstElementChild.disabled=!0;e=a.querySelector(".md-feedback__note [data-md-value='"+e+"']");e&&(e.hidden=!1)}),a.hidden=!1}),location$.subscribe(function(e){n("config","G-YPP6CHKDDE",{page_path:e.pathname})})});var e=document.createElement("script");e.async=!0,e.src="https://www.googletagmanager.com/gtag/js?id=G-YPP6CHKDDE",document.getElementById("__analytics").insertAdjacentElement("afterEnd",e)}</script>
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-YPP6CHKDDE"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-YPP6CHKDDE",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-YPP6CHKDDE",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
   
     <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
   
 
-    
     
     
   </head>
@@ -107,7 +109,7 @@
     </a>
     <label class="md-header__button md-icon" for="__drawer">
       
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3V6m0 5h18v2H3v-2m0 5h18v2H3v-2Z"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -131,32 +133,34 @@
     
     
     
-      <label class="md-header__button md-icon" for="__search">
-        
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5Z"/></svg>
-      </label>
-      <div class="md-search" data-md-component="search" role="dialog">
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
   <label class="md-search__overlay" for="__search"></label>
   <div class="md-search__inner" role="search">
     <form class="md-search__form" name="search">
       <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
       <label class="md-search__icon md-icon" for="__search">
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5Z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12Z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
       </label>
       <nav class="md-search__options" aria-label="Search">
         
         <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
           
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41Z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
         </button>
       </nav>
       
     </form>
     <div class="md-search__output">
-      <div class="md-search__scrollwrap" data-md-scrollfix>
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
         <div class="md-search-result" data-md-component="search-result">
           <div class="md-search-result__meta">
             Initializing search
@@ -167,13 +171,14 @@
     </div>
   </div>
 </div>
+      
     
     
       <div class="md-header__source">
         <a href="https://github.com/peco602/awesome-space-security" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.5.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81z"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
   </div>
   <div class="md-source__repository">
     peco602/awesome-space-security
@@ -218,7 +223,7 @@
       <a href="https://github.com/peco602/awesome-space-security" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.5.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81z"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
   </div>
   <div class="md-source__repository">
     peco602/awesome-space-security
@@ -247,9 +252,16 @@
         <label class="md-nav__link md-nav__link--active" for="__toc">
           
   
+  
   <span class="md-ellipsis">
+    
+  
     Failure Is Not An Option
+  
+
+    
   </span>
+  
   
 
           <span class="md-nav__icon md-icon"></span>
@@ -258,9 +270,16 @@
       <a href="." class="md-nav__link md-nav__link--active">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Failure Is Not An Option
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -283,7 +302,9 @@
         <li class="md-nav__item">
   <a href="#table-of-contents" class="md-nav__link">
     <span class="md-ellipsis">
-      Table of contents
+      
+        Table of contents
+      
     </span>
   </a>
   
@@ -292,7 +313,9 @@
         <li class="md-nav__item">
   <a href="#legend" class="md-nav__link">
     <span class="md-ellipsis">
-      Legend
+      
+        Legend
+      
     </span>
   </a>
   
@@ -301,7 +324,20 @@
         <li class="md-nav__item">
   <a href="#books" class="md-nav__link">
     <span class="md-ellipsis">
-      Books
+      
+        Books
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#conferences" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Conferences
+      
     </span>
   </a>
   
@@ -310,7 +346,9 @@
         <li class="md-nav__item">
   <a href="#directives" class="md-nav__link">
     <span class="md-ellipsis">
-      Directives
+      
+        Directives
+      
     </span>
   </a>
   
@@ -320,7 +358,9 @@
           <li class="md-nav__item">
   <a href="#aerospace-industries-association-aia" class="md-nav__link">
     <span class="md-ellipsis">
-      Aerospace Industries Association (AIA)
+      
+        Aerospace Industries Association (AIA)
+      
     </span>
   </a>
   
@@ -329,7 +369,9 @@
           <li class="md-nav__item">
   <a href="#committee-on-national-security-systems-cnss" class="md-nav__link">
     <span class="md-ellipsis">
-      Committee on National Security Systems (CNSS)
+      
+        Committee on National Security Systems (CNSS)
+      
     </span>
   </a>
   
@@ -338,7 +380,9 @@
           <li class="md-nav__item">
   <a href="#consultative-committee-for-space-data-systems-ccsds" class="md-nav__link">
     <span class="md-ellipsis">
-      Consultative Committee for Space Data Systems (CCSDS)
+      
+        Consultative Committee for Space Data Systems (CCSDS)
+      
     </span>
   </a>
   
@@ -347,7 +391,9 @@
           <li class="md-nav__item">
   <a href="#european-space-agency-esa" class="md-nav__link">
     <span class="md-ellipsis">
-      European Space Agency (ESA)
+      
+        European Space Agency (ESA)
+      
     </span>
   </a>
   
@@ -356,7 +402,20 @@
           <li class="md-nav__item">
   <a href="#federal-office-for-information-security-bsi" class="md-nav__link">
     <span class="md-ellipsis">
-      Federal Office for Information Security (BSI)
+      
+        Federal Office for Information Security (BSI)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#institute-of-electrical-and-electronics-engineers-ieee" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Institute of Electrical and Electronics Engineers (IEEE)
+      
     </span>
   </a>
   
@@ -365,7 +424,9 @@
           <li class="md-nav__item">
   <a href="#ministry-of-economy-trade-and-industry-meti" class="md-nav__link">
     <span class="md-ellipsis">
-      Ministry of Economy, Trade and Industry (METI)
+      
+        Ministry of Economy, Trade and Industry (METI)
+      
     </span>
   </a>
   
@@ -374,7 +435,9 @@
           <li class="md-nav__item">
   <a href="#national-aeronautics-and-space-administration-nasa" class="md-nav__link">
     <span class="md-ellipsis">
-      National Aeronautics and Space Administration (NASA)
+      
+        National Aeronautics and Space Administration (NASA)
+      
     </span>
   </a>
   
@@ -383,7 +446,9 @@
           <li class="md-nav__item">
   <a href="#national-institute-of-standards-and-technology-nist" class="md-nav__link">
     <span class="md-ellipsis">
-      National Institute of Standards and Technology (NIST)
+      
+        National Institute of Standards and Technology (NIST)
+      
     </span>
   </a>
   
@@ -397,7 +462,9 @@
         <li class="md-nav__item">
   <a href="#papers" class="md-nav__link">
     <span class="md-ellipsis">
-      Papers
+      
+        Papers
+      
     </span>
   </a>
   
@@ -406,7 +473,9 @@
         <li class="md-nav__item">
   <a href="#reports" class="md-nav__link">
     <span class="md-ellipsis">
-      Reports
+      
+        Reports
+      
     </span>
   </a>
   
@@ -415,7 +484,9 @@
         <li class="md-nav__item">
   <a href="#talks" class="md-nav__link">
     <span class="md-ellipsis">
-      Talks
+      
+        Talks
+      
     </span>
   </a>
   
@@ -425,7 +496,9 @@
           <li class="md-nav__item">
   <a href="#black-hat" class="md-nav__link">
     <span class="md-ellipsis">
-      Black Hat
+      
+        Black Hat
+      
     </span>
   </a>
   
@@ -434,7 +507,9 @@
           <li class="md-nav__item">
   <a href="#cysat" class="md-nav__link">
     <span class="md-ellipsis">
-      CYSAT
+      
+        CYSAT
+      
     </span>
   </a>
   
@@ -443,7 +518,9 @@
           <li class="md-nav__item">
   <a href="#def-con" class="md-nav__link">
     <span class="md-ellipsis">
-      DEF CON
+      
+        DEF CON
+      
     </span>
   </a>
   
@@ -452,7 +529,9 @@
           <li class="md-nav__item">
   <a href="#other-conferences" class="md-nav__link">
     <span class="md-ellipsis">
-      Other conferences
+      
+        Other conferences
+      
     </span>
   </a>
   
@@ -466,7 +545,9 @@
         <li class="md-nav__item">
   <a href="#threat-modeling" class="md-nav__link">
     <span class="md-ellipsis">
-      Threat Modeling
+      
+        Threat Modeling
+      
     </span>
   </a>
   
@@ -475,7 +556,9 @@
         <li class="md-nav__item">
   <a href="#tools" class="md-nav__link">
     <span class="md-ellipsis">
-      Tools
+      
+        Tools
+      
     </span>
   </a>
   
@@ -518,7 +601,9 @@
         <li class="md-nav__item">
   <a href="#table-of-contents" class="md-nav__link">
     <span class="md-ellipsis">
-      Table of contents
+      
+        Table of contents
+      
     </span>
   </a>
   
@@ -527,7 +612,9 @@
         <li class="md-nav__item">
   <a href="#legend" class="md-nav__link">
     <span class="md-ellipsis">
-      Legend
+      
+        Legend
+      
     </span>
   </a>
   
@@ -536,7 +623,20 @@
         <li class="md-nav__item">
   <a href="#books" class="md-nav__link">
     <span class="md-ellipsis">
-      Books
+      
+        Books
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#conferences" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Conferences
+      
     </span>
   </a>
   
@@ -545,7 +645,9 @@
         <li class="md-nav__item">
   <a href="#directives" class="md-nav__link">
     <span class="md-ellipsis">
-      Directives
+      
+        Directives
+      
     </span>
   </a>
   
@@ -555,7 +657,9 @@
           <li class="md-nav__item">
   <a href="#aerospace-industries-association-aia" class="md-nav__link">
     <span class="md-ellipsis">
-      Aerospace Industries Association (AIA)
+      
+        Aerospace Industries Association (AIA)
+      
     </span>
   </a>
   
@@ -564,7 +668,9 @@
           <li class="md-nav__item">
   <a href="#committee-on-national-security-systems-cnss" class="md-nav__link">
     <span class="md-ellipsis">
-      Committee on National Security Systems (CNSS)
+      
+        Committee on National Security Systems (CNSS)
+      
     </span>
   </a>
   
@@ -573,7 +679,9 @@
           <li class="md-nav__item">
   <a href="#consultative-committee-for-space-data-systems-ccsds" class="md-nav__link">
     <span class="md-ellipsis">
-      Consultative Committee for Space Data Systems (CCSDS)
+      
+        Consultative Committee for Space Data Systems (CCSDS)
+      
     </span>
   </a>
   
@@ -582,7 +690,9 @@
           <li class="md-nav__item">
   <a href="#european-space-agency-esa" class="md-nav__link">
     <span class="md-ellipsis">
-      European Space Agency (ESA)
+      
+        European Space Agency (ESA)
+      
     </span>
   </a>
   
@@ -591,7 +701,20 @@
           <li class="md-nav__item">
   <a href="#federal-office-for-information-security-bsi" class="md-nav__link">
     <span class="md-ellipsis">
-      Federal Office for Information Security (BSI)
+      
+        Federal Office for Information Security (BSI)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#institute-of-electrical-and-electronics-engineers-ieee" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Institute of Electrical and Electronics Engineers (IEEE)
+      
     </span>
   </a>
   
@@ -600,7 +723,9 @@
           <li class="md-nav__item">
   <a href="#ministry-of-economy-trade-and-industry-meti" class="md-nav__link">
     <span class="md-ellipsis">
-      Ministry of Economy, Trade and Industry (METI)
+      
+        Ministry of Economy, Trade and Industry (METI)
+      
     </span>
   </a>
   
@@ -609,7 +734,9 @@
           <li class="md-nav__item">
   <a href="#national-aeronautics-and-space-administration-nasa" class="md-nav__link">
     <span class="md-ellipsis">
-      National Aeronautics and Space Administration (NASA)
+      
+        National Aeronautics and Space Administration (NASA)
+      
     </span>
   </a>
   
@@ -618,7 +745,9 @@
           <li class="md-nav__item">
   <a href="#national-institute-of-standards-and-technology-nist" class="md-nav__link">
     <span class="md-ellipsis">
-      National Institute of Standards and Technology (NIST)
+      
+        National Institute of Standards and Technology (NIST)
+      
     </span>
   </a>
   
@@ -632,7 +761,9 @@
         <li class="md-nav__item">
   <a href="#papers" class="md-nav__link">
     <span class="md-ellipsis">
-      Papers
+      
+        Papers
+      
     </span>
   </a>
   
@@ -641,7 +772,9 @@
         <li class="md-nav__item">
   <a href="#reports" class="md-nav__link">
     <span class="md-ellipsis">
-      Reports
+      
+        Reports
+      
     </span>
   </a>
   
@@ -650,7 +783,9 @@
         <li class="md-nav__item">
   <a href="#talks" class="md-nav__link">
     <span class="md-ellipsis">
-      Talks
+      
+        Talks
+      
     </span>
   </a>
   
@@ -660,7 +795,9 @@
           <li class="md-nav__item">
   <a href="#black-hat" class="md-nav__link">
     <span class="md-ellipsis">
-      Black Hat
+      
+        Black Hat
+      
     </span>
   </a>
   
@@ -669,7 +806,9 @@
           <li class="md-nav__item">
   <a href="#cysat" class="md-nav__link">
     <span class="md-ellipsis">
-      CYSAT
+      
+        CYSAT
+      
     </span>
   </a>
   
@@ -678,7 +817,9 @@
           <li class="md-nav__item">
   <a href="#def-con" class="md-nav__link">
     <span class="md-ellipsis">
-      DEF CON
+      
+        DEF CON
+      
     </span>
   </a>
   
@@ -687,7 +828,9 @@
           <li class="md-nav__item">
   <a href="#other-conferences" class="md-nav__link">
     <span class="md-ellipsis">
-      Other conferences
+      
+        Other conferences
+      
     </span>
   </a>
   
@@ -701,7 +844,9 @@
         <li class="md-nav__item">
   <a href="#threat-modeling" class="md-nav__link">
     <span class="md-ellipsis">
-      Threat Modeling
+      
+        Threat Modeling
+      
     </span>
   </a>
   
@@ -710,7 +855,9 @@
         <li class="md-nav__item">
   <a href="#tools" class="md-nav__link">
     <span class="md-ellipsis">
-      Tools
+      
+        Tools
+      
     </span>
   </a>
   
@@ -726,9 +873,11 @@
           
           
             <div class="md-content" data-md-component="content">
+              
               <article class="md-content__inner md-typeset">
                 
                   
+
 
   
   
@@ -752,7 +901,7 @@ If this list is not complete, you can contribute to make it so. Here is a great 
 <blockquote>
 <p>Inspired by <a href="https://github.com/vinta/awesome-python">awesome-python</a>.</p>
 </blockquote>
-<p><img alt="Space Security" src="https://sparta.aerospace.org/theme/images/Threat_Landscape.png" /></p>
+<p><img alt="Space Security" src="./docs/img/threat-landscape.png" /></p>
 <h2 id="table-of-contents">Table of contents</h2>
 <!--TOC-->
 
@@ -760,6 +909,7 @@ If this list is not complete, you can contribute to make it so. Here is a great 
 <li><a href="#table-of-contents">Table of contents</a></li>
 <li><a href="#legend">Legend</a></li>
 <li><a href="#books">Books</a></li>
+<li><a href="#conferences">Conferences</a></li>
 <li><a href="#directives">Directives</a></li>
 <li><a href="#papers">Papers</a></li>
 <li><a href="#reports">Reports</a></li>
@@ -773,9 +923,9 @@ If this list is not complete, you can contribute to make it so. Here is a great 
 
 <h2 id="legend">Legend</h2>
 <ul>
-<li>Draft <img alt="🚧" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.0.3/assets/svg/1f6a7.svg" title=":construction:" /></li>
-<li>Paid <img alt="💲" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.0.3/assets/svg/1f4b2.svg" title=":heavy_dollar_sign:" /></li>
-<li>Abandoned <img alt="💀" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.0.3/assets/svg/1f480.svg" title=":skull:" /></li>
+<li>Draft <img alt="🚧" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/1f6a7.svg" title=":construction:" /></li>
+<li>Paid <img alt="💲" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/1f4b2.svg" title=":heavy_dollar_sign:" /></li>
+<li>Abandoned <img alt="💀" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/1f480.svg" title=":skull:" /></li>
 </ul>
 <!--LEGEND-->
 
@@ -784,39 +934,45 @@ If this list is not complete, you can contribute to make it so. Here is a great 
 
 <h2 id="books">Books</h2>
 <ul>
-<li><code>2020.03.31</code> <a href="https://www.google.it/books/edition/Cybersecurity_for_Space/31DaDwAAQBAJ?hl=it&amp;gbpv=0">Cybersecurity for Space: Protecting the Final Frontier</a>: The first book focused on the implementation of cybersecurity for space systems <img alt="💲" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.0.3/assets/svg/1f4b2.svg" title=":heavy_dollar_sign:" /></li>
+<li><code>2020.03.31</code> <a href="https://www.google.it/books/edition/Cybersecurity_for_Space/31DaDwAAQBAJ?hl=it&amp;gbpv=0">Cybersecurity for Space: Protecting the Final Frontier</a>: The first book focused on the implementation of cybersecurity for space systems <img alt="💲" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/1f4b2.svg" title=":heavy_dollar_sign:" /></li>
+<li><code>2026.09</code> <a href="https://nostarch.com/spacecraft-hackers-handbook">The Spacecraft Hacker's Handbook</a>: Exploiting Ground Stations, Flight Software, and Satellite Terminals <img alt="💲" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/1f4b2.svg" title=":heavy_dollar_sign:" /></li>
+</ul>
+<h2 id="conferences">Conferences</h2>
+<ul>
+<li><a href="https://security4space.esa.int/">Security for Space Systems (3S)</a>: ESA conference on space system security</li>
+<li><a href="https://spacesec.info/past_workshops.html">SpaceSec</a>: Workshop on the Security of Space and Satellite Systems, co-located with NDSS</li>
 </ul>
 <h2 id="directives">Directives</h2>
 <h3 id="aerospace-industries-association-aia">Aerospace Industries Association (AIA)</h3>
 <ul>
-<li><code>2018.11.29</code> <a href="https://global.ihs.com/doc_detail.cfm?&amp;csf=AIA&amp;item_s_key=00773721&amp;item_key_date=870400&amp;input_doc_number=NAS9933&amp;input_doc_title=&amp;org_code=AIA%2FNAS">NAS9933</a>: Critical Security Controls for Effective Capability in Cyber Defense <img alt="💲" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.0.3/assets/svg/1f4b2.svg" title=":heavy_dollar_sign:" /></li>
+<li><code>2018.11.29</code> <a href="https://store.accuristech.com/standards/aia-nas9933?product_id=2603292">NAS9933</a>: Critical Security Controls for Effective Capability in Cyber Defense <img alt="💲" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/1f4b2.svg" title=":heavy_dollar_sign:" /></li>
 </ul>
 <h3 id="committee-on-national-security-systems-cnss">Committee on National Security Systems (CNSS)</h3>
 <ul>
-<li><code>2012.11.28</code> <a href="https://www.hsdl.org/?view&amp;did=726945">CNSSP-12</a>: National Information Assurance Policy for Space Systems used to Support National Security Missions</li>
+<li><code>2012.11.28</code> <a href="https://webarchive.library.unt.edu/web/20130213205632/http:/www.cnss.gov/Assets/pdf/CNSSP_12_Final.pdf">CNSSP-12</a>: National Information Assurance Policy for Space Systems used to Support National Security Missions</li>
 </ul>
 <h3 id="consultative-committee-for-space-data-systems-ccsds">Consultative Committee for Space Data Systems (CCSDS)</h3>
 <ul>
-<li><code>2011.11</code> <a href="https://public.ccsds.org/Pubs/350x6g1.pdf">CCSDS 350.6-G-1</a>: Space Missions Key Management Concept</li>
-<li><code>2012.11</code> <a href="https://public.ccsds.org/Pubs/351x0m1.pdf">CCSDS 351.0-M-1</a>: Security Architecture for Space Data Systems</li>
-<li><code>2014.12</code> <a href="https://public.ccsds.org/Pubs/350x9g1.pdf">CCSDS 350.9-G-1</a>: CCSDS Cryptographic Algorithms</li>
-<li><code>2018.06</code> <a href="https://public.ccsds.org/Pubs/350x5g1.pdf">CCSDS 350.5-G-1</a>: Space Data Link Security Protocol - Summary of Concept and Rationale</li>
-<li><code>2018.06</code> <a href="https://public.ccsds.org/Pubs/356xb1.pdf">CCSDS 356.0-B-1</a>: Network Layer Security Adaptation Profile</li>
-<li><code>2018.06</code> <a href="https://public.ccsds.org/Pubs/A13x1y1.pdf">CCSDS A13.1-Y-1</a>: CCSDS Recommended Procedures for Cloud-Based Interoperability Testing</li>
-<li><code>2019.03</code> <a href="https://public.ccsds.org/Pubs/350x0g3.pdf">CCSDS 350.0-G-3</a>: The Application of Security to CCSDS Protocols</li>
-<li><code>2019.04</code> <a href="https://public.ccsds.org/Pubs/350x4g2.pdf">CCSDS 350.4-G-2</a>: CCSDS Guide for Secure System Interconnection</li>
-<li><code>2019.04</code> <a href="https://public.ccsds.org/Pubs/350x7g2.pdf">CCSDS 350.7-G-2</a>: Security Guide for Mission Planners</li>
-<li><code>2019.07</code> <a href="https://public.ccsds.org/Pubs/357x0b1.pdf">CCSDS 357.0-B-1</a>: CCSDS Authentication Credentials</li>
-<li><code>2019.08</code> <a href="https://public.ccsds.org/Pubs/352x0b2.pdf">CCSDS 352.0-B-2</a>: CCSDS Cryptographic Algorithms</li>
-<li><code>2020.02</code> <a href="https://public.ccsds.org/Pubs/350x8m2.pdf">CCSDS 350.8-M-2</a>: Information Security Glossary of Terms</li>
-<li><code>2020.02</code> <a href="https://public.ccsds.org/Pubs/355x1b1.pdf">CCSDS 355.1-B-1</a>: Space Data Link Security Protocol - Extended Procedures</li>
-<li><code>2022.02</code> <a href="https://public.ccsds.org/Pubs/350x1g3.pdf">CCSDS 350.1-G-3</a>: Security Threats against Space Missions</li>
-<li><code>2022.07</code> <a href="https://public.ccsds.org/Pubs/355x0b2.pdf">CCSDS 355.0-B-2</a>: Space Data Link Security Protocol</li>
+<li><code>2011.11</code> <a href="https://ccsds.org/Pubs/350x6g1.pdf">CCSDS 350.6-G-1</a>: Space Missions Key Management Concept</li>
+<li><code>2012.11</code> <a href="https://ccsds.org/Pubs/351x0m1.pdf">CCSDS 351.0-M-1</a>: Security Architecture for Space Data Systems</li>
+<li><code>2018.06</code> <a href="https://ccsds.org/Pubs/356xb1.pdf">CCSDS 356.0-B-1</a>: Network Layer Security Adaptation Profile</li>
+<li><code>2018.06</code> <a href="https://ccsds.org/Pubs/A13x1y1.pdf">CCSDS A13.1-Y-1</a>: CCSDS Recommended Procedures for Cloud-Based Interoperability Testing</li>
+<li><code>2019.03</code> <a href="https://ccsds.org/Pubs/350x0g3.pdf">CCSDS 350.0-G-3</a>: The Application of Security to CCSDS Protocols</li>
+<li><code>2019.04</code> <a href="https://ccsds.org/Pubs/350x4g2.pdf">CCSDS 350.4-G-2</a>: CCSDS Guide for Secure System Interconnection</li>
+<li><code>2019.04</code> <a href="https://ccsds.org/Pubs/350x7g2.pdf">CCSDS 350.7-G-2</a>: Security Guide for Mission Planners</li>
+<li><code>2019.07</code> <a href="https://ccsds.org/Pubs/357x0b1.pdf">CCSDS 357.0-B-1</a>: CCSDS Authentication Credentials</li>
+<li><code>2019.08</code> <a href="https://ccsds.org/Pubs/352x0b2.pdf">CCSDS 352.0-B-2</a>: CCSDS Cryptographic Algorithms</li>
+<li><code>2020.02</code> <a href="https://ccsds.org/Pubs/355x1b1.pdf">CCSDS 355.1-B-1</a>: Space Data Link Security Protocol - Extended Procedures</li>
+<li><code>2022.02</code> <a href="https://ccsds.org/Pubs/350x1g3.pdf">CCSDS 350.1-G-3</a>: Security Threats against Space Missions</li>
+<li><code>2022.07</code> <a href="https://ccsds.org/Pubs/355x0b2.pdf">CCSDS 355.0-B-2</a>: Space Data Link Security Protocol</li>
+<li><code>2023.07</code> <a href="https://ccsds.org/Pubs/350x9g2.pdf">CCSDS 350.9-G-2</a>: CCSDS Cryptographic Algorithms</li>
+<li><code>2024.01</code> <a href="https://ccsds.org/Pubs/350x5g2.pdf">CCSDS 350.5-G-2</a>: Space Data Link Security Protocol - Summary of Concept and Rationale</li>
+<li><code>2024.02</code> <a href="https://ccsds.org/Pubs/350x8m3.pdf">CCSDS 350.8-M-3</a>: Information Security Glossary of Terms</li>
 </ul>
 <h3 id="european-space-agency-esa">European Space Agency (ESA)</h3>
 <ul>
-<li><code>1994.10</code> <a href="http://microelectronics.esa.int/vhdl/pss/PSS-05-0.pdf">ESA PSS-05-0 Issue 2</a>: ESA software engineering standards</li>
-<li><code>2000.03.30</code> <a href="http://everyspec.com/ESA/download.php?spec=BSSC_2000-1_I1_2000.029384.pdf">BSSC(2000)1 Issue 1</a>: ESA C and C++ Coding Standards</li>
+<li><code>1994.10</code> <a href="https://everyspec.com/ESA/download.php%3Fspec%3DESA_PSS-05-01_ISSUE-2.010574.pdf">ESA PSS-05-0 Issue 2</a>: ESA software engineering standards</li>
+<li><code>2000.03.30</code> <a href="https://everyspec.com/ESA/download.php?spec=BSSC_2000-1_I1_2000.029384.pdf">BSSC(2000)1 Issue 1</a>: ESA C and C++ Coding Standards</li>
 <li><code>2009.03.06</code> <a href="https://ecss.nl/standard/ecss-e-st-40c-software-general-requirements/">ECSS-E-ST-40C</a>: Software</li>
 <li><code>2013.12.11</code> <a href="https://ecss.nl/hbstms/ecss-e-hb-40a-software-engineering-handbook-11-december-2013/">ECSS-E-HB-40A</a>: Software engineering handbook</li>
 <li><code>2017.02.15</code> <a href="https://ecss.nl/standard/ecss-q-st-80c-rev-1-software-product-assurance-15-february-2017/">ECSS-Q-ST-80C</a>: Software product assurance</li>
@@ -828,6 +984,10 @@ If this list is not complete, you can contribute to make it so. Here is a great 
 <li><code>2022.06.30</code> <a href="https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Grundschutz/profiles/Profile_Space-Infrastructures.pdf?__blob=publicationFile&amp;v=2">IT baseline protection profile for space infrastructures</a>: Minimum Protection for Satellites Covering their Entire Life Cycle</li>
 <li><code>2023.07.28</code> <a href="https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/TechGuidelines/TR03184/BSI-TR-03184_part1.pdf?__blob=publicationFile&amp;v=2">Technical Guideline BSI TR-03184</a>: Information Security for Space Systems - Part 1: Space segment</li>
 </ul>
+<h3 id="institute-of-electrical-and-electronics-engineers-ieee">Institute of Electrical and Electronics Engineers (IEEE)</h3>
+<ul>
+<li><code>2026.07.24</code> <a href="https://ieeexplore.ieee.org/abstract/document/11623450">IEEE 3536-2026</a>: IEEE Standard for Space System Cybersecurity Design <img alt="💲" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/1f4b2.svg" title=":heavy_dollar_sign:" /></li>
+</ul>
 <h3 id="ministry-of-economy-trade-and-industry-meti">Ministry of Economy, Trade and Industry (METI)</h3>
 <ul>
 <li><code>2023.03</code> <a href="https://www.meti.go.jp/shingikai/mono_info_service/sangyo_cyber/wg_seido/wg_uchu_sangyo/pdf/20230331_1e.pdf">Cybersecurity Guidelines for Commercial Space Systems</a></li>
@@ -836,7 +996,7 @@ If this list is not complete, you can contribute to make it so. Here is a great 
 <ul>
 <li><code>2011.11</code> <a href="https://ntrs.nasa.gov/api/citations/20120003291/downloads/20120003291.pdf">NASA/SP-2010-580</a>: NASA System Safety Handbook Volume 1: System Safety Framework and Concepts for Implementation</li>
 <li><code>2014.11</code> <a href="https://ntrs.nasa.gov/api/citations/20150015500/downloads/20150015500.pdf">NASA/SP-2014-612</a>: NASA System Safety Handbook Volume 2: System Safety Concepts, Guidelines, and Implementation Examples</li>
-<li><code>2020.09.04</code> <a href="https://history.nasa.gov/SPD-5.pdf">SPD-5</a>: Cybersecurity Principles for Space Systems</li>
+<li><code>2020.09.04</code> <a href="https://www.govinfo.gov/content/pkg/DCPD-202000653/pdf/DCPD-202000653.pdf">SPD-5</a>: Cybersecurity Principles for Space Systems</li>
 <li><code>2020.12.16</code> <a href="https://explorers.larc.nasa.gov/2023APPROBE/pdf_files/NASA13.%20MRPP_CPS_Candidate_Protection_Strategies-v4.5-20201216.pdf">MRPP.CPS.20201216</a>: Candidate Protection Strategies</li>
 <li><code>2022.07.15</code> <a href="https://standards.nasa.gov/sites/default/files/standards/NASA/A/0/2022-07-15-NASA-STD-1006A-Approved.pdf">NASA-STD-1006A</a>: Space System Protection Standard</li>
 </ul>
@@ -846,17 +1006,21 @@ If this list is not complete, you can contribute to make it so. Here is a great 
 <li><code>2004.03.31</code> <a href="https://s3vi.ndc.nasa.gov/ssri-kb/static/resources/nasa-gb-8719.13.pdf">NASA-GB-8719.13</a>: NASA Software Safety Guidebook</li>
 <li><code>2005.05.24</code> <a href="https://ntrs.nasa.gov/api/citations/20080039927/downloads/20080039927.pdf">SEL-94-003</a>: NASA C++ Coding Standard and Style Guide</li>
 <li><code>2020.09</code> <a href="https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf">NIST SP 800-53 Rev. 5</a>: Security and Privacy Controls for Information Systems and Organizations</li>
-<li><code>2021.02</code> <a href="https://nvlpubs.nist.gov/nistpubs/ir/2021/NIST.IR.8323.pdf">NIST IR 8323</a>: Foundational PNT Profile: Applying the Cybersecurity Framework for the Responsible Use of Positioning, Navigation, and Timing (PNT) Services</li>
-<li><code>2022.02</code> <a href="https://nvlpubs.nist.gov/nistpubs/ir/2022/NIST.IR.8270-draft2.pdf">NIST IR 8270</a>: Introduction to Cybersecurity for Commercial Satellite Operations <img alt="🚧" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.0.3/assets/svg/1f6a7.svg" title=":construction:" /></li>
 <li><code>2022.05</code> <a href="https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-161r1.pdf">NIST SP 800-161r1</a>: Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations</li>
 <li><code>2022.12</code> <a href="https://nvlpubs.nist.gov/nistpubs/ir/2022/NIST.IR.8401.pdf">NIST IR 8401</a>: Satellite Ground Segment: Applying the Cybersecurity Framework to Satellite Command and Control</li>
+<li><code>2023.01</code> <a href="https://nvlpubs.nist.gov/nistpubs/ir/2023/NIST.IR.8323r1.pdf">NIST IR 8323r1</a>: Foundational PNT Profile: Applying the Cybersecurity Framework for the Responsible Use of Positioning, Navigation, and Timing (PNT) Services</li>
+<li><code>2023.07</code> <a href="https://nvlpubs.nist.gov/nistpubs/ir/2023/NIST.IR.8270.pdf">NIST IR 8270</a>: Introduction to Cybersecurity for Commercial Satellite Operations</li>
 </ul>
 <h2 id="papers">Papers</h2>
 <ul>
 <li><code>2016.04.30</code> <a href="https://www.cscjournals.org/manuscript/Journals/IJCSS/Volume10/Issue1/IJCSS-1200.pdf">Satellite Network Hacking &amp; Security Analysis</a>, International Journal of Computer Science and Security (IJCSS)</li>
 <li><code>2018.12</code> <a href="https://2ea998fc-9f95-482a-87f8-dd57460966a8.filesusr.com/ugd/e741d3_daa22cd1e5234b8f9139fa9c7406be29.pdf">Cybersecurity Principles for Space Systems</a>, Journal of Aerospace Computing, Information and Communication</li>
+<li><code>2020.05.12</code> <a href="https://link.springer.com/article/10.1007/s10207-020-00503-w">Cyber security in New Space</a>, International Journal of Information Security</li>
 <li><code>2021.07</code> <a href="https://www.computer.org/csdl/proceedings-article/smc-it/2021/856000a068/1ANLcp3WNag">CubeSat Security Attack Tree Analysis</a>, 8th IEEE International Conference on Space Mission Challenges for Information Technology (SMC-IT 2021)</li>
-<li><code>2023.05.26</code> <a href="https://web.eecs.umich.edu/~barisk/public/pcspoof.pdf">PCspooF: Compromising the Safety of Time-Triggered Ethernet</a>, IEEE Symposium on Security and Privacy 2023</li>
+<li><code>2023.05.26</code> <a href="https://ieeexplore.ieee.org/document/10179318">PCspooF: Compromising the Safety of Time-Triggered Ethernet</a>, IEEE Symposium on Security and Privacy 2023</li>
+<li><code>2025.10.13</code> <a href="https://satcom.sysnet.ucsd.edu/docs/dontlookup_ccs25_fullpaper.pdf">Don't Look Up: There Are Sensitive Internal Links in the Clear on GEO Satellites</a>, ACM CCS 2025</li>
+<li><code>2025.11</code> <a href="https://pure.tue.nl/ws/portalfiles/portal/375669792/llncs.pdf">A Key-Update Mechanism for the Space Data Link Security Protocol</a>, CANS 2025</li>
+<li><code>2026.05.18</code> <a href="https://arxiv.org/pdf/2610.06258">SatBleed: Security of Commoditized Communication Modules in Satellites</a>, IEEE Symposium on Security and Privacy 2026</li>
 </ul>
 <h2 id="reports">Reports</h2>
 <ul>
@@ -864,6 +1028,9 @@ If this list is not complete, you can contribute to make it so. Here is a great 
 <li><code>2020.10</code> <a href="https://aerospace.org/sites/default/files/2020-10/Bailey%20SPD5_20201010%20V2_formatted.pdf">Establishing Space Cybersecurity Policy, Standards, &amp; Risk Management Practices</a></li>
 <li><code>2021.04.29</code> <a href="https://aerospace.org/sites/default/files/2022-07/DistroA-TOR-2021-01333-Cybersecurity%20Protections%20for%20Spacecraft--A%20Threat%20Based%20Approach.pdf">Cybersecurity Protections for Spacecraft: A Threat Based Approach</a></li>
 <li><code>2023.04</code> <a href="https://csis-website-prod.s3.amazonaws.com/s3fs-public/2023-04/230414_Bingen_Space_Assessment.pdf?VersionId=oMsUS8MupLbZi3BISPrqPCKd5jDejZnJ">Space Threat Assessment: A Report of the CSIS Aerospace Security Project</a></li>
+<li><code>2024.04</code> <a href="https://www.cisa.gov/sites/default/files/2024-06/Space%20Systems%20Security%20and%20Resilience%20Landscape%20-%20Zero%20Trust%20in%20the%20Space%20Environment%20%28508%29.pdf">Space Systems Security and Resilience Landscape: Zero Trust in the Space Environment</a>, CISA</li>
+<li><code>2026.09</code> <a href="https://ethz.ch/content/dam/ethz/special-interest/gess/cis/center-for-securities-studies/pdfs/css-studies-006-en.pdf">Space Cyber Threat Intelligence: Threat Landscape Report 2025</a>, ETH Zurich CSS</li>
+<li><code>2026.10</code> <a href="https://ecs-org.eu/publications/eu-cybersecurity-industrial-policy-for-space/">EU Cybersecurity Industrial Policy for Space</a>, ECSO</li>
 </ul>
 <h2 id="talks">Talks</h2>
 <h3 id="black-hat">Black Hat</h3>
@@ -875,7 +1042,7 @@ If this list is not complete, you can contribute to make it so. Here is a great 
 </ul>
 <h3 id="cysat">CYSAT</h3>
 <ul>
-<li><code>2022.04.07</code> <a href="https://www.youtube.com/watch?v=Kfwiw-2TkMw">Cyber range for space a way to optimize the cybersecurity process</a>, CYSAT 2022</li>
+<li><a href="https://www.youtube.com/@CYSAT/videos">CYSAT YouTube channel</a>: Recorded talks from all CYSAT editions</li>
 </ul>
 <h3 id="def-con">DEF CON</h3>
 <ul>
@@ -901,15 +1068,15 @@ If this list is not complete, you can contribute to make it so. Here is a great 
 </ul>
 <h2 id="tools">Tools</h2>
 <ul>
-<li><a href="https://www.rheagroup.com/document/citef-pdf-brochure/">CITEF</a>: Next Generation Cyber-Range Services for space missions <img alt="💲" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.0.3/assets/svg/1f4b2.svg" title=":heavy_dollar_sign:" /></li>
+<li><a href="https://www.nexovagroup.eu/sites/default/files/media/files/2024-10/citef_brochure_oct_2024_digital_lr.pdf">CITEF</a>: Next Generation Cyber-Range Services for space missions <img alt="💲" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/1f4b2.svg" title=":heavy_dollar_sign:" /></li>
 <li><a href="https://github.com/nasa/CryptoLib">CryptoLib</a>: Provide a software-only solution using the CCSDS Space Data Link Security Protocol - Extended Procedures (SDLS-EP) to secure communications between a spacecraft running the core Flight System (cFS) and a ground station.</li>
-<li><a href="https://www.qascom.it/GNSS-software-simulation.php">QA707</a>: Fully configurable GNSS Software Defined Radio (SDR) simulator for flexible generations of GNSS signals, interferences and authentication schemes up to RF level <img alt="💲" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.0.3/assets/svg/1f4b2.svg" title=":heavy_dollar_sign:" /></li>
-<li><a href="https://www.teletel.eu/products-overview/">iSAFT</a>: Advanced solutions for the validation of satellite/spacecraft on-board data networks including SpaceWire, SpaceFibre, MIL-STD-1553, Time-Triggered Ethernet, CAN/CANOpen, WizardLink and others <img alt="💲" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.0.3/assets/svg/1f4b2.svg" title=":heavy_dollar_sign:" /></li>
+<li><a href="https://www.qascom.com/products/gnss-simulators/">QA707</a>: Fully configurable GNSS Software Defined Radio (SDR) simulator for flexible generations of GNSS signals, interferences and authentication schemes up to RF level <img alt="💲" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/1f4b2.svg" title=":heavy_dollar_sign:" /></li>
+<li><a href="https://www.teletel.eu/products/">iSAFT</a>: Advanced solutions for the validation of satellite/spacecraft on-board data networks including SpaceWire, SpaceFibre, MIL-STD-1553, Time-Triggered Ethernet, CAN/CANOpen, WizardLink and others <img alt="💲" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/1f4b2.svg" title=":heavy_dollar_sign:" /></li>
 </ul>
 <!--CONTENT-->
 
 <hr />
-<p>If you have any question about this opinionated list, do not hesitate to contact me <a href="https://twitter.com/peco602">@Peco602</a> on Twitter or open an issue on GitHub.</p>
+<p>If you have any question about this opinionated list, do not hesitate to contact me <a href="https://x.com/peco602">@Peco602</a> on Twitter or open an issue on GitHub.</p>
 
 
 
@@ -948,7 +1115,8 @@ If this list is not complete, you can contribute to make it so. Here is a great 
   
 </div>
       
-        <div class="md-social">
+        
+<div class="md-social">
   
     
     
@@ -958,7 +1126,7 @@ If this list is not complete, you can contribute to make it so. Here is a great 
       
     
     <a href="https://www.peco602.com" target="_blank" rel="noopener" title="www.peco602.com" class="md-social__link">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.5.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc.--><path d="M192 32c0 17.7 14.3 32 32 32 123.7 0 224 100.3 224 224 0 17.7 14.3 32 32 32s32-14.3 32-32C512 128.9 383.1 0 224 0c-17.7 0-32 14.3-32 32zm0 96c0 17.7 14.3 32 32 32 70.7 0 128 57.3 128 128 0 17.7 14.3 32 32 32s32-14.3 32-32c0-106-86-192-192-192-17.7 0-32 14.3-32 32zm-96 16c0-26.5-21.5-48-48-48S0 117.5 0 144v224c0 79.5 64.5 144 144 144s144-64.5 144-144-64.5-144-144-144h-16v96h16c26.5 0 48 21.5 48 48s-21.5 48-48 48-48-21.5-48-48V144z"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M224 24c0-13.3 10.7-24 24-24 145.8 0 264 118.2 264 264 0 13.3-10.7 24-24 24s-24-10.7-24-24c0-119.3-96.7-216-216-216-13.3 0-24-10.7-24-24M80 96c26.5 0 48 21.5 48 48v224c0 26.5 21.5 48 48 48s48-21.5 48-48-21.5-48-48-48c-8.8 0-16-7.2-16-16v-64c0-8.8 7.2-16 16-16 79.5 0 144 64.5 144 144s-64.5 144-144 144S32 447.5 32 368V144c0-26.5 21.5-48 48-48m168 0c92.8 0 168 75.2 168 168 0 13.3-10.7 24-24 24s-24-10.7-24-24c0-66.3-53.7-120-120-120-13.3 0-24-10.7-24-24s10.7-24 24-24"/></svg>
     </a>
   
     
@@ -969,7 +1137,7 @@ If this list is not complete, you can contribute to make it so. Here is a great 
       
     
     <a href="https://github.com/peco602" target="_blank" rel="noopener" title="github.com" class="md-social__link">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.5.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc.--><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
     </a>
   
     
@@ -980,7 +1148,7 @@ If this list is not complete, you can contribute to make it so. Here is a great 
       
     
     <a href="https://twitter.com/peco602" target="_blank" rel="noopener" title="twitter.com" class="md-social__link">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.5.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc.--><path d="M459.37 151.716c.325 4.548.325 9.097.325 13.645 0 138.72-105.583 298.558-298.558 298.558-59.452 0-114.68-17.219-161.137-47.106 8.447.974 16.568 1.299 25.34 1.299 49.055 0 94.213-16.568 130.274-44.832-46.132-.975-84.792-31.188-98.112-72.772 6.498.974 12.995 1.624 19.818 1.624 9.421 0 18.843-1.3 27.614-3.573-48.081-9.747-84.143-51.98-84.143-102.985v-1.299c13.969 7.797 30.214 12.67 47.431 13.319-28.264-18.843-46.781-51.005-46.781-87.391 0-19.492 5.197-37.36 14.294-52.954 51.655 63.675 129.3 105.258 216.365 109.807-1.624-7.797-2.599-15.918-2.599-24.04 0-57.828 46.782-104.934 104.934-104.934 30.213 0 57.502 12.67 76.67 33.137 23.715-4.548 46.456-13.32 66.599-25.34-7.798 24.366-24.366 44.833-46.132 57.827 21.117-2.273 41.584-8.122 60.426-16.243-14.292 20.791-32.161 39.308-52.628 54.253z"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M459.4 151.7c.3 4.5.3 9.1.3 13.6 0 138.7-105.6 298.6-298.6 298.6-59.5 0-114.7-17.2-161.1-47.1 8.4 1 16.6 1.3 25.3 1.3 49.1 0 94.2-16.6 130.3-44.8-46.1-1-84.8-31.2-98.1-72.8 6.5 1 13 1.6 19.8 1.6 9.4 0 18.8-1.3 27.6-3.6-48.1-9.7-84.1-52-84.1-103v-1.3c14 7.8 30.2 12.7 47.4 13.3-28.3-18.8-46.8-51-46.8-87.4 0-19.5 5.2-37.4 14.3-53C87.4 130.8 165 172.4 252.1 176.9c-1.6-7.8-2.6-15.9-2.6-24C249.5 95.1 296.3 48 354.4 48c30.2 0 57.5 12.7 76.7 33.1 23.7-4.5 46.5-13.3 66.6-25.3-7.8 24.4-24.4 44.8-46.1 57.8 21.1-2.3 41.6-8.1 60.4-16.2-14.3 20.8-32.2 39.3-52.6 54.3"/></svg>
     </a>
   
     
@@ -991,7 +1159,7 @@ If this list is not complete, you can contribute to make it so. Here is a great 
       
     
     <a href="https://www.linkedin.com/in/giovanni-pecoraro-078500155/" target="_blank" rel="noopener" title="www.linkedin.com" class="md-social__link">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.5.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc.--><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3M135.4 416H69V202.2h66.5V416zM102.2 96a38.5 38.5 0 1 1 0 77 38.5 38.5 0 1 1 0-77m282.1 320h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9z"/></svg>
     </a>
   
     
@@ -999,7 +1167,7 @@ If this list is not complete, you can contribute to make it so. Here is a great 
     
     
     <a href="mailto:giovanni1.pecoraro@protonmail.com" target="_blank" rel="noopener" title="" class="md-social__link">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.5.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc.--><path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4l217.6 163.2c11.4 8.5 27 8.5 38.4 0l217.6-163.2c12.1-9.1 19.2-23.3 19.2-38.4 0-26.5-21.5-48-48-48H48zM0 176v208c0 35.3 28.7 64 64 64h384c35.3 0 64-28.7 64-64V176L294.4 339.2a63.9 63.9 0 0 1-76.8 0L0 176z"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4l208 156a48 48 0 0 0 57.6 0l208-156c12.1-9.1 19.2-23.3 19.2-38.4 0-26.5-21.5-48-48-48zM0 196v188c0 35.3 28.7 64 64 64h384c35.3 0 64-28.7 64-64V196L313.6 344.8c-34.1 25.6-81.1 25.6-115.2 0z"/></svg>
     </a>
   
 </div>
@@ -1014,10 +1182,13 @@ If this list is not complete, you can contribute to make it so. Here is a great 
     </div>
     
     
-    <script id="__config" type="application/json">{"base": ".", "features": [], "search": "assets/javascripts/workers/search.b8dbb3d2.min.js", "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}}</script>
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": [], "search": "assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="assets/javascripts/bundle.1e8ae164.min.js"></script>
+      <script src="assets/javascripts/bundle.d7400e89.min.js"></script>
       
     
   </body>
