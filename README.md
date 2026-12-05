@@ -84,7 +84,7 @@ If this list is not complete, you can contribute to make it so. Here is a great 
 - `2024.02` [CCSDS 350.8-M-3](https://ccsds.org/Pubs/350x8m3.pdf): Information Security Glossary of Terms
 
 ### European Space Agency (ESA)
-- `1994.10` [ESA PSS-05-0 Issue 2](https://everyspec.com/ESA/download.php%3Fspec%3DESA_PSS-05-01_ISSUE-2.010574.pdf): ESA software engineering standards
+- `1994.10` [ESA PSS-05-0 Issue 2](https://everyspec.com/ESA/ESA_PSS-05-01_ISSUE-2_10574/): ESA software engineering standards
 - `2000.03.30` [BSSC(2000)1 Issue 1](https://everyspec.com/ESA/download.php?spec=BSSC_2000-1_I1_2000.029384.pdf): ESA C and C++ Coding Standards
 - `2009.03.06` [ECSS-E-ST-40C](https://ecss.nl/standard/ecss-e-st-40c-software-general-requirements/): Software
 - `2013.12.11` [ECSS-E-HB-40A](https://ecss.nl/hbstms/ecss-e-hb-40a-software-engineering-handbook-11-december-2013/): Software engineering handbook
