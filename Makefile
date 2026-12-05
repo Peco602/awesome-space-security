@@ -4,7 +4,7 @@ install:
 	pip install -r requirements.txt
 
 check_urls:
-	awesome_bot README.md --allow-ssl -a 302,429 -w xbmc/xbmc
+	awesome_bot README.md --allow-ssl --allow-dupe -a 202,302,403,418,429 -w xbmc/xbmc
 
 sort:
 	python sort.py

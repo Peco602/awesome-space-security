@@ -17,7 +17,7 @@ If this list is not complete, you can contribute to make it so. Here is a great 
 
 > Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 
-![Space Security](./docs/img/threat-landscape.png)
+![Space Security](https://raw.githubusercontent.com/Peco602/awesome-space-security/refs/heads/main/docs/img/threat-landscape.png)
 
 ## Table of contents
 
