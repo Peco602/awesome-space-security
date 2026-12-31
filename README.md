@@ -171,6 +171,7 @@ If this list is not complete, you can contribute to make it so. Here is a great 
 ## Tools
 - [CITEF](https://www.nexovagroup.eu/sites/default/files/media/files/2024-10/citef_brochure_oct_2024_digital_lr.pdf): Next Generation Cyber-Range Services for space missions :heavy_dollar_sign:
 - [CryptoLib](https://github.com/nasa/CryptoLib): Provide a software-only solution using the CCSDS Space Data Link Security Protocol - Extended Procedures (SDLS-EP) to secure communications between a spacecraft running the core Flight System (cFS) and a ground station.
+- [Hudhud](https://github.com/farsecpk/hudhud): Open-source analyser that checks drone flight logs and u-blox receiver logs for signs of GNSS jamming, spoofing and meaconing.
 - [QA707](https://www.qascom.com/products/gnss-simulators/): Fully configurable GNSS Software Defined Radio (SDR) simulator for flexible generations of GNSS signals, interferences and authentication schemes up to RF level :heavy_dollar_sign:
 - [iSAFT](https://www.teletel.eu/products/ ): Advanced solutions for the validation of satellite/spacecraft on-board data networks including SpaceWire, SpaceFibre, MIL-STD-1553, Time-Triggered Ethernet, CAN/CANOpen, WizardLink and others :heavy_dollar_sign:
 <!--CONTENT-->
